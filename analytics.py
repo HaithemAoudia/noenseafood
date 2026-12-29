@@ -1,7 +1,7 @@
 import pandas as pd
 
 def calculate_customer_metrics(df):
-    """Calculate customer metrics"""
+    """Calculate customer metrics """
     if len(df) == 0:
         return pd.DataFrame(columns=["customer_name", "num_transactions", "total_revenue", "AOV", "transaction_frequency"])
     
